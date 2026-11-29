@@ -12,14 +12,19 @@
   "lane": {
     "branch": "lane/D{n}",
     "worktree": "../{repo}-D{n}",
-    "setup": "pnpm db:lane"
+    "copy": [".env"],
+    "setup": "pnpm install --frozen-lockfile && pnpm db:lane"
   },
   "commands": {
     "check": "pnpm check",
     "step-check": "pnpm step:check",
     "gate": "pnpm lint && pnpm check-types && pnpm test && pnpm size && pnpm format:check"
   },
-  "ci": { "default": "on", "workflow": "gate.yml", "main": "on" },
+  "ci": {
+    "default": "on",
+    "workflow": "gate.yml",
+    "main": "on"
+  },
   "release": null,
   "merge": "merge-commit"
 }
