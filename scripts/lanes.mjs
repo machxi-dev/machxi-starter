@@ -46,8 +46,12 @@ const LANE_FILE = /^(D\d+)\.md$/;
 /** `- Key: value` — a field of a lane file. */
 const FIELD = /^- ([A-Z][a-z]+): (.*)$/;
 
-/** `[D34](../0034-lanes-on-one-machine.md)` — the deliverable and its plan. */
-const DELIVERABLE = /^\[(D\d+)\]\(\.\.\/(\d{4}-[a-z0-9-]+\.md)\)$/;
+/**
+ * `[D34](../0034-lanes-on-one-machine.md)` — the deliverable and its plan; or,
+ * for a plan in Slipway's shape, `[D37](../D37.md)`, the lane that adopts the
+ * plugin (D37, Slipway's design §13.5) and removes this script.
+ */
+const DELIVERABLE = /^\[(D\d+)\]\(\.\.\/((?:\d{4}-[a-z0-9-]+|D\d+)\.md)\)$/;
 
 /**
  * `[0079](../../adr/0079-….md)` — a record as a lane file links it, the label
@@ -115,7 +119,10 @@ export function parseLaneFile(name, text) {
   if (
     !deliverable ||
     deliverable[1] !== file[1] ||
-    !deliverable[2].startsWith(`${padded}-`)
+    !(
+      deliverable[2].startsWith(`${padded}-`) ||
+      deliverable[2] === `${file[1]}.md`
+    )
   ) {
     bad(
       at("Deliverable").line,
