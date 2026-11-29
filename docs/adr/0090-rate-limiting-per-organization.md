@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes (at the step that builds it): [ADR-0020](0020-security-baseline.md) §Decision, the rate-limiting row, as carried by [ADR-0059](0059-ci-containers-and-deployment.md), [ADR-0066](0066-infrastructure-seams.md), [ADR-0069](0069-development-rate-limit-profile.md) and [ADR-0073](0073-review-hardening.md) (delta: one more limiter category, keyed on the organization a membership resolved, and the global limiter gives an address its count back for a request that category admitted — a deliberate loosening of the per-address backstop for authenticated tenant traffic; the global maximum, its window and key, every other limiter, the store, the development profile and the key's fallback stand). Every parent stands for everything not named here.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)), from machxi-ship's ADR-1010 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 8, the step that builds it, where ADR-0020 moves to `superseded by` for the rate-limiting row.
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)), from machxi-ship's ADR-1010 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 11, the step that builds it, where ADR-0020 moves to `superseded by` for the rate-limiting row.
 
 ## Context
 

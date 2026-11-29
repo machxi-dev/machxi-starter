@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes: none. `DATA_ENCRYPTION_KEYS` is a new variable under [ADR-0004](0004-configuration-and-environment.md)'s rule as carried, and a new secret under [ADR-0078](0078-backend-closing-wave.md) §2's production refusal of a committed value; both stand as written.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)) from machxi-ship's record of data encryption at rest at `ce5499b5`, re-stated for the starter without its callers. `proposed` at writing, accepted at the head of `D37.10`, the step that builds it. Amendable in place, labelled, while D37 is `in progress` ([the ledger](../plan/README.md#the-window)).
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)) from machxi-ship's record of data encryption at rest at `ce5499b5`, re-stated for the starter without its callers. `proposed` at writing, accepted at the head of `D37.13`, the step that builds it. Amendable in place, labelled, while D37 is `in progress` ([the ledger](../plan/README.md#the-window)).
 
 ## Context
 

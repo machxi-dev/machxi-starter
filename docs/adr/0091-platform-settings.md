@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes: none. Additive: [ADR-0045](0045-user-settings.md)'s per-account settings and [ADR-0004](0004-configuration-and-environment.md)'s environment configuration stand as decided, and §1 below says which values belong to each and which to this table.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)), from machxi-ship's ADR-1011 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 9, the step that builds it.
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)), from machxi-ship's ADR-1011 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 12, the step that builds it.
 
 ## Context
 

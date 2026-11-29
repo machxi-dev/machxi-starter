@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes: [ADR-0059](0059-ci-containers-and-deployment.md) §6 as carried by [ADR-0073](0073-review-hardening.md) and [ADR-0078](0078-backend-closing-wave.md) (delta: the reference deployment gains a `worker` service, the API image with `dist/worker.js`, a second entry of the API's bundle, as its command); [ADR-0078](0078-backend-closing-wave.md) §4 and [ADR-0083](0083-row-level-security-without-widenings.md) §6 (delta: the composition root's opener places a job's scope on a transaction opened inside a job, and the request's otherwise). Every parent stands for everything not named here.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)), from machxi-ship's ADR-1006 at `ce5499b5` with its amendments folded in, rewritten as the starter's own: one runner, the configuration and the container's keys at the root, and the staff routes over failed jobs built with the queue. `proposed` at writing; accepted at the head of step 5, the step that builds §1–§4 and §6–§7, where each parent's status line moves; §5 is built at step 6.
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)), from machxi-ship's ADR-1006 at `ce5499b5` with its amendments folded in, rewritten as the starter's own: one runner, the configuration and the container's keys at the root, and the staff routes over failed jobs built with the queue. `proposed` at writing; accepted at the head of step 8, the step that builds §1–§4 and §6–§7, where each parent's status line moves; §5 is built at step 9.
 
 ## Context
 

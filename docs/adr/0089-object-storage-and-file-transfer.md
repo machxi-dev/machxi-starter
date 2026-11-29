@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes (at the step that builds it): [ADR-0073](0073-review-hardening.md) §9 as carried by [ADR-0074](0074-review-follow-ups.md) (delta: each SPA image's Content-Security-Policy names the storage origin in `connect-src` and `img-src`, from a build argument of its own under the API origin's refusal, and an empty value adds no source; every other directive, the `__API_ORIGIN__` mechanism and the proof on the built page stand). Every parent stands for everything not named here.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)), from machxi-ship's ADR-1008 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 7, the step that builds it, where ADR-0073 moves to `superseded by` for §9.
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)), from machxi-ship's ADR-1008 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 10, the step that builds it, where ADR-0073 moves to `superseded by` for §9.
 
 ## Context
 

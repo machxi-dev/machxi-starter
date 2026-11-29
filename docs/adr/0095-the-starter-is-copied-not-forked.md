@@ -19,7 +19,7 @@
   - ADR-0084 §1's link check, as amended at its D36.5;
   - ADR-0084 §3.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)) on the operator's decision of the same day that the fork lifecycle is retired, with machxi-ship's closing record at `ce5499b5` as the precedent for what goes. `proposed` at writing, accepted at the head of `D37.13`, the step that builds it, where each parent's status line names this record. Amendable in place, labelled, while D37 is `in progress` ([the ledger](../plan/README.md#the-window)).
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)) on the operator's decision of the same day that the fork lifecycle is retired, with machxi-ship's closing record at `ce5499b5` as the precedent for what goes. `proposed` at writing, accepted at the head of `D37.1`, the step that builds it, where each parent's status line names this record. Amendable in place, labelled, while D37 is `in progress` ([the ledger](../plan/README.md#the-window)).
 
 ## Context
 

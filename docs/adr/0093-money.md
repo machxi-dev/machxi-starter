@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes: none. The helpers sit in `@repo/contracts` with zod as its only runtime dependency, as [ADR-0023](0023-shared-contracts-package.md) keeps it. The column helper is a schema file under [ADR-0006](0006-database-postgres-drizzle.md). Both stand as written.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)) from machxi-ship's money record at `ce5499b5`, re-stated for the starter without its callers. `proposed` at writing, accepted at the head of `D37.11`, the step that builds it. Amendable in place, labelled, while D37 is `in progress` ([the ledger](../plan/README.md#the-window)).
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)) from machxi-ship's money record at `ce5499b5`, re-stated for the starter without its callers. `proposed` at writing, accepted at the head of `D37.14`, the step that builds it. Amendable in place, labelled, while D37 is `in progress` ([the ledger](../plan/README.md#the-window)).
 
 ## Context
 

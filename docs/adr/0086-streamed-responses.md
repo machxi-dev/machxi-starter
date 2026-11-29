@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes: [ADR-0012](0012-response-envelope.md) §Shapes and §Enforcement (delta: a response may be an event stream whose events carry the envelope's shapes, written by one stream responder in `core/http` beside `respond.*`; once its headers are sent, that responder and not the error middleware writes a failure, as a terminal event); [ADR-0033](0033-browser-api-client-and-session.md) §The axios instance and §401 and the single-flight refresh, as carried by [ADR-0051](0051-platform-extraction.md) for where the client lives (delta: the client gains a `fetch` stream reader beside the axios instance, sharing its store, its fences and its single-flight refresh). Every parent stands for everything not named here.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)), from machxi-ship's ADR-1009 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 3, the step that builds it, where ADR-0012 and ADR-0033 move to `superseded by` for the sections named above.
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)), from machxi-ship's ADR-1009 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 6, the step that builds it, where ADR-0012 and ADR-0033 move to `superseded by` for the sections named above.
 
 ## Context
 

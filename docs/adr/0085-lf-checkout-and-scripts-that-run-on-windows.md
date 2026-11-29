@@ -4,7 +4,7 @@
 - Date: 2026-11-28
 - Supersedes: none. Additive: [ADR-0082](0082-lanes-on-one-machine-and-one-main.md) §2's lock stands as decided, and §3 below adds how a wait is bounded and how a lock is let go when its holder is stopped.
 
-> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/0037-platform-give-back.md`](../plan/0037-platform-give-back.md)), from machxi-ship's ADR-1012 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 2, the step that builds it.
+> Written 2026-11-28 by `/scope` for D37 ([`docs/plan/D37.md`](../plan/D37.md)), from machxi-ship's ADR-1012 at `ce5499b5`, rewritten as if decided here. `proposed` at writing; accepted at the head of step 5, the step that builds it.
 
 ## Context
 

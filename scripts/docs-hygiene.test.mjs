@@ -2136,6 +2136,8 @@ test("a lane file that does not parse is refused, not skipped", () => {
     good.text.replace("2026-09-29", "yesterday"),
     // Another deliverable's plan, whose tier the check would read.
     good.text.replace("(../0030-x.md)", "(../0031-x.md)"),
+    // Another deliverable's plan in Slipway's shape.
+    good.text.replace("(../0030-x.md)", "(../D31.md)"),
   ];
   for (const text of cases) {
     const violations = check([{ ...good, text }]);
@@ -2146,6 +2148,21 @@ test("a lane file that does not parse is refused, not skipped", () => {
     "lane-malformed",
     "lane-missing",
   ]);
+});
+
+test("a lane file may link its plan in Slipway's shape, D<n>.md", () => {
+  const good = lane(30, ["0079"]);
+  const slipway = {
+    ...good,
+    text: good.text.replace("(../0030-x.md)", "(../D30.md)"),
+  };
+  const plan = plansFor([good])("0030-x.md");
+  const violations = checkLanes({
+    ledger: ledgerWith(rowsFor([slipway]), current([slipway])),
+    laneFiles: [slipway],
+    readPlan: (rel) => (rel === "D30.md" ? plan : null),
+  });
+  assert.deepEqual(rules(violations), []);
 });
 
 test("a record not written as a matching link is refused", () => {
